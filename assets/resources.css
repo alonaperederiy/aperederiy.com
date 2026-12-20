@@ -37,3 +37,22 @@
 @media(max-width:370px){.resource-product-main{grid-template-columns:minmax(0,1fr)}.resource-cover{max-width:145px}}
 
 .resource-product + .resource-product{border-top:1px solid #ded3c6;margin-top:26px;padding-top:26px}
+
+/* Non-binding demand test, separate from purchase and free sample */
+.resource-interest{border:1px solid #ded3c6;background:#fff8f0;border-radius:10px;padding:13px 14px;display:grid;gap:7px}
+.resource-interest .resource-test-caption{font-size:11px;line-height:1.4;color:#766755}
+.resource-interest .resource-test-price{font-size:14px;line-height:1.4;color:#343331}
+.interest-toggle{min-width:0}
+.resource-category .interest-toggle summary{display:block;list-style:none;min-height:0;padding:10px 12px;margin:4px 0 0;border:1px solid #705b48;border-radius:8px;color:#705b48;font:600 14px/1.4 Manrope,sans-serif;text-align:center;cursor:pointer}
+.resource-category .interest-toggle summary::after{content:' +'}
+.resource-category .interest-toggle[open] summary::after{content:' −'}
+.interest-form{display:grid;gap:10px;margin-top:13px}
+.interest-form>label{font-size:13px;font-weight:600;color:#343331}
+.interest-form input[type=email]{min-width:0;width:100%;box-sizing:border-box;background:white;padding:10px 9px;border:1px solid #a88b70;border-radius:6px;color:#343331;font:inherit}
+.interest-form .interest-consent{display:flex;align-items:flex-start;gap:8px;font-weight:400;line-height:1.45}
+.interest-consent input{flex:none;margin:3px 0 0;accent-color:#705b48}
+.interest-form .interest-privacy,.interest-form .interest-status{font-size:11px;line-height:1.55}
+.interest-form button{background:#705b48;color:white;border:0;border-radius:8px;padding:11px;font:600 14px Manrope,sans-serif;cursor:pointer}
+.interest-form button:disabled{opacity:.6;cursor:default}
+.interest-form a{color:#705b48;text-decoration:underline;overflow-wrap:anywhere}
+.interest-form .interest-status:empty{display:none}

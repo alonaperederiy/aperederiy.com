@@ -23,3 +23,15 @@
 .resources-page nav a[aria-current="page"]{border-bottom:2px solid #b69b80}
 @media(max-width:720px){.resources-wrap{padding:36px 20px 44px}.resources-intro{margin-bottom:28px}.resource-grid{grid-template-columns:1fr;gap:16px}.resource-category summary{min-height:210px}.resources-page header{position:relative}.resource-note{margin-top:28px}}
 @media(prefers-reduced-motion:reduce){.resource-category{transition:none}}
+
+/* Personal workbook card */
+.resource-product{display:flex;flex-direction:column;gap:16px;text-align:left}
+.resource-product-main{display:grid;grid-template-columns:minmax(86px,34%) minmax(0,1fr);gap:16px;align-items:start}
+.resource-cover{width:100%;height:auto;display:block;border:1px solid #ded3c6;border-radius:6px;box-shadow:0 4px 12px #70543a17}
+.resource-product-copy h2{font:500 clamp(25px,3vw,32px)/1.15 'Cormorant Garamond',Georgia,serif;margin:0 0 8px;color:#343331}
+.resource-product-copy p{font-size:14px;line-height:1.55}
+.resource-product-copy .resource-product-meta{font-size:12px;color:#716558;margin-bottom:8px}
+.resource-download{display:block;text-align:center;background:#705b48;color:#fff!important;padding:13px 14px;border-radius:9px;font-size:14px;font-weight:600;text-decoration:none;line-height:1.35}
+.resource-download:hover{background:#554435;text-decoration:underline}.resource-download:focus-visible{outline:3px solid #82684d;outline-offset:3px}
+.resource-product .resource-product-note{font-size:12px;line-height:1.55;color:#635d56}
+@media(max-width:370px){.resource-product-main{grid-template-columns:minmax(0,1fr)}.resource-cover{max-width:145px}}

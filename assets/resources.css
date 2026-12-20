@@ -35,3 +35,5 @@
 .resource-download:hover{background:#554435;text-decoration:underline}.resource-download:focus-visible{outline:3px solid #82684d;outline-offset:3px}
 .resource-product .resource-product-note{font-size:12px;line-height:1.55;color:#635d56}
 @media(max-width:370px){.resource-product-main{grid-template-columns:minmax(0,1fr)}.resource-cover{max-width:145px}}
+
+.resource-product + .resource-product{border-top:1px solid #ded3c6;margin-top:26px;padding-top:26px}

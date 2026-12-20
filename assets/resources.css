@@ -1,0 +1,25 @@
+/* Resources: uses the site's existing warm neutral palette and typography. */
+.resources-page{min-height:100vh;display:flex;flex-direction:column}
+.resources-page main{flex:1;width:100%}
+.resources-wrap{max-width:1100px;margin:auto;padding:clamp(38px,7vw,84px) 24px 64px}
+.resources-intro{max-width:760px;margin:0 auto 40px;text-align:center}
+.resources-intro h1{font-size:clamp(37px,5.2vw,62px);line-height:1.13;margin:0 0 16px;overflow-wrap:anywhere}
+.resources-intro p{font-size:clamp(16px,2vw,19px);color:#635d56;margin:0}
+.resource-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:24px}
+.resource-category{background:#fff;border:1px solid #ded3c6;border-radius:20px;overflow:hidden;transition:border-color .2s,box-shadow .2s;min-width:0}
+.resource-category:hover,.resource-category[open]{border-color:#a88b70;box-shadow:0 8px 28px #70543a12}
+.resource-category summary{list-style:none;display:flex;flex-direction:column;gap:14px;min-height:260px;padding:clamp(25px,4vw,42px);cursor:pointer}
+.resource-category summary::-webkit-details-marker{display:none}
+.resource-category summary:focus-visible{outline:3px solid #82684d;outline-offset:-5px;border-radius:18px}
+.resource-category.personal{background:#f1e9df}
+.resource-category .category-title{display:block;font:400 clamp(30px,3.7vw,44px)/1.15 'Cormorant Garamond',Georgia,serif}
+.resource-category .category-copy{color:#5c554e;line-height:1.65;display:block}
+.resource-category .category-toggle{margin-top:auto;align-self:flex-end;display:grid;place-items:center;border:1px solid #a68a70;border-radius:50%;height:42px;width:42px;color:#65513d;font-size:25px;line-height:1;flex:none}
+.resource-category .category-toggle::before{content:'+'}
+.resource-category[open] .category-toggle::before{content:'−'}
+.resource-list{border-top:1px solid #ded3c6;padding:22px clamp(25px,4vw,42px);background:#ffffff80}
+.resource-list p{margin:0;color:#5f5953}
+.resource-note{max-width:750px;margin:36px auto 0;text-align:center;font-size:14px;color:#635d56}
+.resources-page nav a[aria-current="page"]{border-bottom:2px solid #b69b80}
+@media(max-width:720px){.resources-wrap{padding:36px 20px 44px}.resources-intro{margin-bottom:28px}.resource-grid{grid-template-columns:1fr;gap:16px}.resource-category summary{min-height:210px}.resources-page header{position:relative}.resource-note{margin-top:28px}}
+@media(prefers-reduced-motion:reduce){.resource-category{transition:none}}
